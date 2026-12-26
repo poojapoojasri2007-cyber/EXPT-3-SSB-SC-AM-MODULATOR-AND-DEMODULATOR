@@ -40,11 +40,11 @@ demodulation.
  Verify the generated waveform using Tabulation and Model Waveform 
 # CODE
 ```
-am = 10;
-fm = 500;
-ac = 20;
-fc = 5000;
-fs = 50000;
+am = 5;
+fm = 100;
+ac = 10;
+fc = 1000;
+fs = 10000;
 t = 0:1/fs:2/fm;
 em1 = am * cos(1.57-(2 * %pi * fm * t));
 em2 = am * cos(2 * %pi * fm * t);
