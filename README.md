@@ -75,18 +75,19 @@ title("SSB-SC Upper Sideband (USB)");
 xlabel("Time (s)");
 ylabel("Amplitude");
 ```
-# TABULATION 
-<img width="925" height="1600" alt="image" src="https://github.com/user-attachments/assets/cfb3e0c2-4187-4b66-89df-1916dc343f2e" />
+# TABULATION
 
+![Experiment 3 — tabulation, page 1](images/ex3-page-01.jpg)
 
-# CALCULATION 
-<img width="1097" height="1599" alt="image" src="https://github.com/user-attachments/assets/0dcad9ad-40f9-4cba-b0e9-7e9cafd2d0f1" />
+# CALCULATION
 
-<img width="1541" height="1600" alt="image" src="https://github.com/user-attachments/assets/37868a8c-3880-4e05-a1c2-fc6d1392fe1a" />
+![Experiment 3 — calculation, page 2](images/ex3-page-02.jpg)
 
-# MODEL GRAPH 
+![Experiment 3 — calculation, page 3](images/ex3-page-03.jpg)
 
-<img width="1599" height="1498" alt="image" src="https://github.com/user-attachments/assets/f6bfe668-1995-46ab-8a2f-b58ce95f8e92" />
+# MODEL GRAPH
+
+![Experiment 3 — model graph, page 4](images/ex3-page-04.jpg)
 
 # RESULT
 Thus, the Single sideband (SSB) using was successfully generated using Scilab.
